@@ -1,0 +1,17 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "3K5DXFPZ4K.com.artist4rhythm.metronome"
+        ],
+        "components": [
+          {
+            "/": "/metronome/join/*",
+            "comment": "Band room invite links open in the app"
+          }
+        ]
+      }
+    ]
+  }
+}
