@@ -1,0 +1,2 @@
+# .well-known 폴더(애플 앱 링크 확인 파일)를 웹에 공개
+include: [".well-known"]
